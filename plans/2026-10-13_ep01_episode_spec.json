@@ -1,0 +1,146 @@
+{
+ "kind": "episode",
+ "aspect": "16:9",
+ "place_ref": "CLASSROOM_REVERSE",
+ "layout_ref": "auto/chain/EP01/W4.jpg",
+ "end_card": "TO BE CONTINUED...",
+ "cast_block": "Reference images: 1 is Mia, 2 is Fatih, 3 is Tombik, 4 is Omer, 5 is Bruce (take only their faces, hair, eyes, skin and body shapes from these, their clothes are replaced by the school uniform), 6 is Miss Lily the teacher (brown hair in a ponytail, round glasses, mustard-yellow cardigan), 7 is Fatih's father (an adult man with short brown hair, a short beard and a navy shirt), 8 is the classroom, 9 is an earlier approved picture of this class that shows the seating at desks for two. Mia has sandy hair, hazel-green eyes and a small lilac hair clip. Tombik is chubby with blue eyes and a small earring.",
+ "room": "The classroom of reference image 8, its walls, windows, boards, door and furniture unchanged, warm morning sunlight through the windows. Rows of wooden desks for two, every desk shared by two children, 18 children in the room. The seating never changes: Fatih and Mia share the front desk on the left side of the room as seen from the teacher, Mia on the left half and Fatih on the right half. Omer and Bruce share the desk directly behind them, Omer behind Fatih and Bruce behind Mia. Tombik sits at the front desk across the narrow aisle to the right of Fatih, next to a girl with black braids. Thirteen other classmates, boys and girls with different skin tones and hairstyles, fill the desks behind. Textbooks, notebooks, pencils and pencil cases on the desks, a backpack on every chair (Fatih red, Mia purple, Tombik yellow, Omer orange, Bruce teal). A round wall clock shows about nine o'clock. The teacher's desk at the front has a homework tray, pens and books. The only classroom door is in the back wall on the left as seen from the teacher.",
+ "uniform": "All eighteen children wear the same school uniform: a white collared shirt, a navy cardigan, a burgundy-and-navy striped tie and a small plain shield-shaped school crest without letters on the upper-left chest, the boys charcoal-grey trousers, the girls a navy-and-burgundy plaid skirt.",
+ "people": "Fatih is the boy on the right half of the front-left desk, Mia the sandy-haired girl beside him, Omer and Bruce sit behind them, Tombik is the chubby boy across the aisle, Miss Lily is the teacher with the ponytail, round glasses and mustard-yellow cardigan.",
+ "voices": "Voices, the same in the whole film: Fatih a bright, lively nine-year-old boy, Mia a clear, quick nine-year-old girl, Omer a loud, confident boy, Bruce a calm, precise boy, Tombik a warm, chuckling boy, Miss Lily a warm, kind woman, Fatih's father a cheerful man with a deep voice.",
+ "shots": [
+  {
+   "key": "W",
+   "seconds": 10,
+   "frame": "A medium-wide shot from the front of the room at the children's eye level, looking at the class. In the foreground Fatih and Mia at their desk, Fatih with an enormous confident smile, his red backpack closed on his lap. Behind them Omer and Bruce, across the aisle Tombik with a sandwich in paper on his desk. All the classmates are visible behind them, the door in the back wall on the left is closed. Miss Lily stands at the right edge of the picture at the front, holding a few papers.",
+   "clip": "The camera slowly moves a little closer to Fatih's big confident smile. Miss Lily at the right says cheerfully in her warm, kind woman's voice: \"Good morning! Homework on the desk, please!\" All the children open their backpacks, zippers buzz and papers rustle. Fatih, still smiling proudly, unzips his red backpack and starts to search inside it.",
+   "sounds": "backpack zippers opening, papers rustling, books on desks",
+   "expect": [
+    "Miss Lily says: \"Good morning! Homework on the desk, please!\"",
+    "The children open their backpacks, Fatih smiles confidently and searches his red backpack."
+   ]
+  },
+  {
+   "key": "F2",
+   "seconds": 10,
+   "frame": "A medium close shot of Fatih and Mia at their desk, Fatih holding his open red backpack, a textbook already on the desk in front of him, Mia beside him laying her homework sheet neatly on her desk. Classmates visible behind them.",
+   "clip": "Fatih pulls a banana out of the backpack and puts it on the desk, then a small yellow rubber duck, which squeaks once as he sets it down. He looks into the empty backpack, his smile slowly disappears, his eyebrows rise, his eyes widen and his shoulders sink. He leans to Mia and whispers in his bright, lively nine-year-old boy voice: \"Mia... I left it at home.\" Mia gives him a sharp sideways glance and whispers in her clear, quick nine-year-old girl voice: \"Again?!\"",
+   "sounds": "one short squeak of a rubber duck, rustling of the bag",
+   "expect": [
+    "Fatih takes a banana and a yellow rubber duck out of his bag, the duck squeaks.",
+    "Fatih whispers: \"Mia... I left it at home.\" Mia whispers: \"Again?!\""
+   ]
+  },
+  {
+   "key": "F3",
+   "seconds": 10,
+   "frame": "A medium shot of the friends from the front: Mia at her desk with a pencil and a small folded note, Fatih nervous beside her with the textbook, banana and yellow rubber duck on his desk, Omer and Bruce leaning forward behind them, Tombik across the aisle turned towards them. Classmates behind them.",
+   "clip": "Mia quickly scribbles on the small note, folds it and taps it, then whispers in her clear, quick nine-year-old girl voice: \"Okay. We need a plan.\" Omer leans forward confidently and says in his loud, confident boy voice: \"I'll run home and get it!\" Fatih turns to him and whispers in his bright, lively nine-year-old boy voice: \"It's forty minutes away!\"",
+   "sounds": "pencil scribbling on paper, quiet classroom murmur",
+   "expect": [
+    "Mia whispers: \"Okay. We need a plan.\"",
+    "Omer says: \"I'll run home and get it!\" Fatih answers: \"It's forty minutes away!\""
+   ]
+  },
+  {
+   "key": "F4",
+   "seconds": 10,
+   "frame": "A medium shot of Omer and Bruce at their desk behind Fatih and Mia, Omer grinning with his chest out, Bruce holding a small calculator. Across the aisle Tombik holds his sandwich. Mia and Fatih in the foreground turned towards them, seen from the side.",
+   "clip": "Omer puffs out his chest and says proudly in his loud, confident boy voice: \"I'm fast.\" Bruce taps his small calculator, looks at it and says in his calm, precise boy voice: \"Mathematically... impossible.\" Tombik lifts his sandwich with a big happy grin and says in his warm, chuckling boy voice: \"First, we eat!\" Mia closes her eyes in frustration.",
+   "sounds": "calculator beeps, sandwich paper crinkling",
+   "expect": [
+    "Omer says: \"I'm fast.\" Bruce looks at a calculator: \"Mathematically... impossible.\"",
+    "Tombik lifts his sandwich: \"First, we eat!\" Mia closes her eyes."
+   ]
+  },
+  {
+   "key": "F5",
+   "seconds": 10,
+   "frame": "A close shot of Bruce at his desk folding a small sheet of plain white notebook paper into a little paper plane the size of a hand, Omer beside him watching, Fatih and Mia in front of them seen from behind, Tombik across the aisle with his sandwich.",
+   "clip": "Bruce makes the last fold of the little white paper plane, raises his eyebrows and whispers in his calm, precise boy voice: \"Watch this.\" He gently tosses the small paper toy. In slow motion the little white paper plane glides softly through the air across the front desks towards Tombik's desk.",
+   "sounds": "paper folding, a soft whoosh of paper in the air",
+   "expect": [
+    "Bruce folds a small white paper plane and whispers: \"Watch this.\"",
+    "The little paper plane glides slowly through the classroom."
+   ]
+  },
+  {
+   "key": "F6",
+   "seconds": 10,
+   "frame": "A wide shot of the front desks: Tombik holding his sandwich up in surprise, a small white paper plane touching the sandwich, Omer half rising from his chair with his arms out. Fatih and Mia at their desk, Bruce behind, classmates behind them. Miss Lily at the front edge of the picture with her back half turned.",
+   "clip": "The little paper plane bumps softly against Tombik's sandwich. Tombik jumps and the sandwich bounces up into the air. Omer reaches out to catch it and slides from his chair onto the floor with a soft comical bump, unhurt, while Tombik catches his sandwich again. The paper plane lands on a nearby desk. Miss Lily turns around and says in her warm, kind woman's voice: \"Omer?\" Omer, sitting on the floor, says embarrassed in his loud, confident boy voice: \"Gravity attacked me.\" A few classmates giggle quietly.",
+   "sounds": "a soft comical thump, a chair sliding, quiet giggles",
+   "expect": [
+    "The paper plane touches Tombik's sandwich, Omer slides off his chair to the floor.",
+    "Miss Lily: \"Omer?\" Omer: \"Gravity attacked me.\" Classmates giggle."
+   ]
+  },
+  {
+   "key": "F7",
+   "seconds": 10,
+   "frame": "A medium tracking shot: Miss Lily walking between the desks towards Fatih's desk. Fatih at his desk with the duck, banana and textbook, glancing nervously at his friends, Mia beside him, Tombik across the aisle holding his sandwich, Omer back on his chair behind. The little paper plane lies on a desk.",
+   "clip": "The camera follows Miss Lily as she walks slowly towards Fatih's desk. Fatih looks nervously from her to his friends. Tombik leans across the aisle and holds his sandwich up right in front of Fatih's face, then whispers in his warm, chuckling boy voice: \"Sandwich shield!\"",
+   "sounds": "footsteps on the floor, sandwich paper crinkling",
+   "expect": [
+    "Miss Lily walks towards Fatih's desk.",
+    "Tombik holds his sandwich in front of Fatih's face: \"Sandwich shield!\""
+   ]
+  },
+  {
+   "key": "F8",
+   "seconds": 10,
+   "frame": "A medium shot at Fatih's desk: Miss Lily stands beside it, Tombik leaning over from across the aisle holding his sandwich in front of Fatih's face, Mia beside Fatih. Classmates visible behind them.",
+   "clip": "Miss Lily raises one eyebrow and says calmly in her warm, kind woman's voice: \"Tombik. Sandwich down.\" Tombik slowly lowers the sandwich and says in his warm, chuckling boy voice: \"Mission failed.\" Mia covers her face with one hand.",
+   "sounds": "sandwich paper crinkling, a quiet classroom",
+   "expect": [
+    "Miss Lily: \"Tombik. Sandwich down.\"",
+    "Tombik lowers the sandwich: \"Mission failed.\" Mia covers her face."
+   ]
+  },
+  {
+   "key": "F9",
+   "seconds": 10,
+   "frame": "An over-the-shoulder shot from behind Miss Lily's shoulder towards Fatih and Mia at their desk. Fatih looks up at her, his desk shows only the textbook, the banana and the yellow rubber duck, no homework. Mia beside him. Classmates behind them.",
+   "clip": "Miss Lily looks at the empty space on Fatih's desk and says gently in her warm, kind woman's voice: \"Fatih?\" Fatih takes a breath and says in his bright, lively nine-year-old boy voice: \"I forgot my homework. I'm sorry.\" Miss Lily's face softens and she says in her warm, kind woman's voice: \"Thank you for being honest.\" Mia gives Fatih a small approving smile.",
+   "sounds": "a quiet classroom, a soft breath",
+   "expect": [
+    "Miss Lily: \"Fatih?\" Fatih: \"I forgot my homework. I'm sorry.\"",
+    "Miss Lily: \"Thank you for being honest.\" Mia smiles at Fatih."
+   ]
+  },
+  {
+   "key": "F10",
+   "seconds": 10,
+   "frame": "A medium-wide shot from the front of the room towards the back: Fatih and Mia at their desk in the foreground turned around, the classmates behind them turned towards the door in the back wall on the left. The door is open and Fatih's father stands in it, slightly out of breath, holding a plain blue folder above his shoulder.",
+   "clip": "Fatih's father calls out happily in his cheerful, deep man's voice: \"Fatih! I saved the day!\" Fatih covers his face with both hands and says in his bright, lively nine-year-old boy voice: \"Dad! Not so loud!\" The father gives a big exaggerated friendly wave. The classmates smile and exchange amused looks.",
+   "sounds": "a door opening, a man breathing a little fast, amused murmurs",
+   "expect": [
+    "Fatih's father in the door with a blue folder: \"Fatih! I saved the day!\"",
+    "Fatih covers his face: \"Dad! Not so loud!\""
+   ]
+  },
+  {
+   "key": "F11",
+   "seconds": 10,
+   "frame": "A medium shot at the teacher's desk at the front: Miss Lily holding the open plain blue folder with one handwritten paper inside, Fatih's father standing next to her. On the right Fatih and Mia at their desk nearby, classmates behind.",
+   "clip": "Miss Lily looks at the paper in the folder and says in her warm, kind woman's voice: \"This is a shopping list.\" The father looks confused and says in his cheerful, deep man's voice: \"Oops.\" Fatih slowly lowers his head onto his desk and says in his bright, lively nine-year-old boy voice: \"We're moving to another country.\" Miss Lily presses her lips together, trying not to laugh.",
+   "sounds": "paper rustling, a quiet classroom",
+   "expect": [
+    "Miss Lily opens the blue folder: \"This is a shopping list.\" The father: \"Oops.\"",
+    "Fatih lowers his head: \"We're moving to another country.\""
+   ]
+  },
+  {
+   "key": "F12",
+   "seconds": 10,
+   "frame": "A medium shot of Fatih and Mia at their desk, the same small yellow rubber duck on Fatih's desk, Miss Lily standing at the front edge of the picture, classmates behind them.",
+   "clip": "Miss Lily says cheerfully in her warm, kind woman's voice: \"Remember, science projects tomorrow!\" Fatih freezes. Mia slowly turns to him and says in her clear, quick nine-year-old girl voice: \"You did yours... right?\" Fatih picks up the yellow rubber duck and says in his bright, lively nine-year-old boy voice: \"Does this count as science?\" He squeezes it and it squeaks loudly. Mia stares at him in disbelief.",
+   "sounds": "one loud squeak of a rubber duck",
+   "expect": [
+    "Miss Lily: \"Remember, science projects tomorrow!\" Mia: \"You did yours... right?\"",
+    "Fatih holds up the duck: \"Does this count as science?\" The duck squeaks."
+   ]
+  }
+ ]
+}
